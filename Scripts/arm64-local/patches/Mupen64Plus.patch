@@ -1,0 +1,13 @@
+diff --git a/MupenGameCore.m b/MupenGameCore.m
+index c62fcf8..4dfff89 100644
+--- a/MupenGameCore.m
++++ b/MupenGameCore.m
+@@ -316,7 +316,7 @@ - (BOOL)loadFileAtPath:(NSString *)path error:(NSError **)error
+ //    int ival = EMUMODE_PURE_INTERPRETER;
+ //#else
+ #ifdef __aarch64__
+-	int ival = EMUMODE_PURE_INTERPRETER;
++	int ival = EMUMODE_INTERPRETER; // cached interpreter: much faster than pure, no JIT needed
+ #else
+     int ival = EMUMODE_DYNAREC;
+ #endif
